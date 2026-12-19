@@ -52,6 +52,14 @@ Continuously exploring new technologies like TypeScript, GraphQL, and web animat
   <img src="https://skillicons.dev/icons?i=express" height="45" alt="express logo" />
   <img width="5" />
   <img src="https://skillicons.dev/icons?i=sass" height="45" alt="sass logo"  />
+  <br />
+  <br />
+  <img src="https://skillicons.dev/icons?i=nestjs,flutter,dart,postgres,prisma,mysql,docker,git,github,vercel,netlify,postman,figma,vscode&perline=14" height="45" alt="NestJS, Flutter, Dart, PostgreSQL, Prisma, MySQL, Docker, Git, GitHub, Vercel, Netlify, Postman, Figma and VS Code" />
+  <br />
+  <br />
+  <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" height="32" alt="React Native" />
+  <img src="https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white" height="32" alt="NestJS" />
+  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" height="32" alt="Flutter" />
 </div>
 
 
