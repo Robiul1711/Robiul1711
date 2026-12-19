@@ -30,8 +30,9 @@ My work sits at the intersection of clean interface design and reliable engineer
     <td width="33%" valign="top">
       <strong>Specialization</strong>
       <br />
-      React · Next.js · TypeScript<br />
-      Node.js · Express · MongoDB
+      React · Next.js<br />
+      TypeScript · Node.js<br />
+      Express · MongoDB
     </td>
     <td width="34%" valign="top">
       <strong>Interests</strong>
