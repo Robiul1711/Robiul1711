@@ -1,151 +1,73 @@
+
 <div align="center">
+  <img height="220" src="https://github.com/Robiul1711/Robiul1711/blob/main/Black%20Minimalist%20Corporate%20Business%20Personal%20Profile%20LinkedIn%20Banner.gif" />
+</div>
+<div align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&pause=1000&color=029BC0&center=true&vCenter=true&width=800&lines=🌟+Front-End+Developer;⚛️+React+Developer;🔥+MERN+Stack+Enthusiast;💻+JavaScript+Lover;📦+MongoDB+Specialist;🚀+Express+JS+Expert" alt="Typing SVG" />
+</div>
 
-<img src="./assets/profile-banner-v3.svg" alt="Robiul Islam Ashiq — MERN Stack Developer" width="100%" />
 
-<br />
-<br />
 
-<a href="https://ashiq-lab.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-View_Work-0F172A?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-<a href="https://www.linkedin.com/in/robiul-islam-ashiq-5081b2194/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<img src="https://komarev.com/ghpvc/?username=Robiul1711&label=Profile%20Views&color=334155&style=for-the-badge" alt="Profile views" />
+
+## 🧑‍💻 About Me
+
+MERN Stack Developer with over 1 year of hands-on experience in designing and developing responsive, full-stack web applications. Passionate about crafting scalable architectures, writing clean, maintainable code, and delivering exceptional user experiences.
+
+Proficient in React, Next.js, Node.js, Express, and MongoDB, with a strong grasp of RESTful API design, state management (Redux, React Query), and authentication systems.
+
+Experienced in building modern front-end interfaces using Tailwind CSS, Ant Design, and Framer Motion for seamless UX. On the backend, skilled at structuring secure APIs, integrating third-party services, and optimizing database performance.
+
+Continuously exploring new technologies like TypeScript, GraphQL, and web animations to enhance development efficiency and product quality.
+
+
+
+
+## 🛠 Tech Stack
+
+<div align="left">
+  <img src="https://skillicons.dev/icons?i=nextjs" height="45" alt="nextjs logo" />
+  <img width="5" />
+  <img src="https://skillicons.dev/icons?i=ts" height="45" alt="typescript logo" />
+  <img width="5" />
+  <img src="https://skillicons.dev/icons?i=redux" height="45" alt="redux logo" />
+  <img width="5" />
+  <img src="https://skillicons.dev/icons?i=react" height="45" alt="react logo" />
+  <img width="5" />
+  <img src="https://skillicons.dev/icons?i=mongodb" height="45" alt="mongodb logo" />
+  <img width="5" />
+  <img src="https://skillicons.dev/icons?i=firebase" height="45" alt="firebase logo" />
+  <img width="5" />
+  <img src="https://skillicons.dev/icons?i=js" height="45" alt="javascript logo" />
+  <img width="5" />
+  <img src="https://skillicons.dev/icons?i=html" height="45" alt="html5 logo" />
+  <img width="5" />
+  <img src="https://skillicons.dev/icons?i=tailwind" height="45" alt="tailwindcss logo" />
+  <img width="5" />
+  <img src="https://skillicons.dev/icons?i=css" height="45" alt="css logo" />
+  <img width="5" />
+  <img src="https://skillicons.dev/icons?i=bootstrap" height="45" alt="bootstrap logo" />
+  <img width="5" />
+  <img src="https://skillicons.dev/icons?i=nodejs" height="45" alt="nodejs logo" />
+  <img width="5" />
+  <img src="https://skillicons.dev/icons?i=express" height="45" alt="express logo" />
+  <img width="5" />
+  <img src="https://skillicons.dev/icons?i=sass" height="45" alt="sass logo"  />
+</div>
+
+
+
+## 📊 GitHub Stats  
+
+<div align="">
+<!-- ✅ Full Width Summary Card -->
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Robiul1711&theme=radical" alt="Robiul's GitHub Summary" width="100%" />
+
+<!-- ✅ 2-Column Grid for Stats -->
+<div style="display: flex; justify-content: center; flex-wrap: wrap; gap: 10px; margin-top: 40px;"> <img src="https://denvercoder1-github-readme-stats.vercel.app/api?username=Robiul1711&show_icons=true&count_private=true&theme=react&border_color=7F3FBF&bg_color=0D1117&title_color=F85D7F&icon_color=F8D866" height="192px" /> <img src="https://denvercoder1-github-readme-stats.vercel.app/api/top-langs/?username=Robiul1711&langs_count=8&layout=compact&theme=react&border_color=7F3FBF&bg_color=0D1117&title_color=F85D7F&icon_color=F8D866" height="192px" /> </div>
+
+
+<!-- ✅ Activity Graph Full Width -->
+<!-- <img src="https://github-readme-activity-graph.vercel.app/graph?username=Robiul1711&custom_title=Robiul's%20GitHub%20Activity%20Graph&bg_color=0D1117&color=7F3FBF&line=7F3FBF&point=7F3FBF&area=true" width="100%" /> -->
 
 </div>
 
----
-
-## Profile
-
-I am a **MERN Stack Developer** with **2 years of hands-on experience** building modern web applications, admin dashboards, and API-driven products. I currently work as a **Front End Developer at Softvence Alpha, Dhaka**.
-
-My work sits at the intersection of clean interface design and reliable engineering: responsive frontends, secure authentication, structured APIs, and maintainable codebases that can evolve with the product.
-
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <strong>Currently</strong>
-      <br />
-      Front End Developer<br />
-      Softvence Alpha, Dhaka
-    </td>
-    <td width="33%" valign="top">
-      <strong>Specialization</strong>
-      <br />
-      React · Next.js<br />
-      TypeScript · Node.js<br />
-      Express · MongoDB
-    </td>
-    <td width="34%" valign="top">
-      <strong>Interests</strong>
-      <br />
-      SaaS platforms · Dashboards<br />
-      AI integration · Flutter
-    </td>
-  </tr>
-</table>
-
----
-
-## Expertise
-
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <h3>Frontend Engineering</h3>
-      <p>Responsive, accessible interfaces with reusable component architecture and predictable state management.</p>
-      <sub>React · Next.js · TypeScript · Tailwind CSS · Redux</sub>
-    </td>
-    <td width="33%" valign="top">
-      <h3>Backend & APIs</h3>
-      <p>Secure REST APIs, authentication, authorization, and database models designed for real product workflows.</p>
-      <sub>Node.js · Express · MongoDB · PostgreSQL · JWT</sub>
-    </td>
-    <td width="34%" valign="top">
-      <h3>Product Development</h3>
-      <p>End-to-end delivery of dashboards, CMS platforms, e-commerce features, and AI-enabled experiences.</p>
-      <sub>Firebase · Docker · Vercel · Flutter · Dart</sub>
-    </td>
-  </tr>
-</table>
-
----
-
-## Technology Stack
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,redux,nodejs,express&perline=8" alt="Core development stack" />
-
-<br />
-<br />
-
-<img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,prisma,firebase,docker,git,github&perline=8" alt="Database and development tools" />
-
-<br />
-<br />
-
-<img src="https://skillicons.dev/icons?i=vercel,netlify,flutter,dart,html,css,vscode&perline=7" alt="Deployment, mobile and editor tools" />
-
-</div>
-
----
-
-## Engineering Principles
-
-<table>
-  <tr>
-    <td width="25%" valign="top">
-      <strong>Clarity</strong>
-      <br />
-      <sub>Readable code, explicit types, and components with a single responsibility.</sub>
-    </td>
-    <td width="25%" valign="top">
-      <strong>Performance</strong>
-      <br />
-      <sub>Fast interfaces, efficient data flow, and thoughtful rendering decisions.</sub>
-    </td>
-    <td width="25%" valign="top">
-      <strong>Security</strong>
-      <br />
-      <sub>Authentication, authorization, and validation treated as core features.</sub>
-    </td>
-    <td width="25%" valign="top">
-      <strong>Scalability</strong>
-      <br />
-      <sub>Architecture that stays maintainable as products and teams grow.</sub>
-    </td>
-  </tr>
-</table>
-
----
-
-## GitHub Activity
-
-<div align="center">
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Robiul1711&theme=tokyonight" alt="GitHub profile summary" width="100%" />
-
-<br />
-<br />
-
-<img src="https://github-readme-stats.vercel.app/api?username=Robiul1711&show_icons=true&count_private=true&theme=tokyonight&hide_border=true" alt="GitHub statistics" height="180" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Robiul1711&langs_count=8&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" height="180" />
-
-</div>
-
----
-
-## Connect
-
-I am interested in building thoughtful web products, collaborating with product teams, and exploring practical applications of AI in modern software.
-
-<div align="center">
-
-<a href="https://ashiq-lab.vercel.app/"><img src="https://img.shields.io/badge/Explore_Portfolio-2563EB?style=for-the-badge" alt="Explore portfolio" /></a>
-<a href="https://www.linkedin.com/in/robiul-islam-ashiq-5081b2194/"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
-
-<br />
-<br />
-
-<sub>Robiul Islam Ashiq · MERN Stack Developer · Dhaka, Bangladesh</sub>
-
-</div>
