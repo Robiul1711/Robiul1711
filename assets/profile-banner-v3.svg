@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="Robiul Islam Ashiq, MERN Stack Developer">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#020617"/><stop offset="55%" stop-color="#0b1f3a"/><stop offset="100%" stop-color="#0e3a5d"/></linearGradient>
+<linearGradient id="line" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#38bdf8"/><stop offset="100%" stop-color="#2dd4bf"/></linearGradient>
+<radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#0ea5e9" stop-opacity=".38"/><stop offset="100%" stop-color="#0ea5e9" stop-opacity="0"/></radialGradient>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#fff" stroke-opacity=".04"/></pattern>
+<style>
+.eyebrow{font:700 15px Inter,Segoe UI,Arial,sans-serif;letter-spacing:4px;fill:#7dd3fc}
+.title{font:800 56px Inter,Segoe UI,Arial,sans-serif;letter-spacing:-1.6px;fill:#fff}
+.role{font:650 25px Inter,Segoe UI,Arial,sans-serif;fill:#dbeafe}
+.sub{font:400 18px Inter,Segoe UI,Arial,sans-serif;fill:#a9bdd6}
+.metric{font:800 25px Inter,Segoe UI,Arial,sans-serif;fill:#fff}
+.label{font:600 13px Inter,Segoe UI,Arial,sans-serif;letter-spacing:1.6px;fill:#8fb3d9}
+.code{font:15px Consolas,Menlo,monospace}
+.chip{font:700 14px Inter,Segoe UI,Arial,sans-serif;fill:#dbeafe}
+</style>
+</defs>
+<rect width="1200" height="360" rx="26" fill="url(#bg)"/>
+<rect width="1200" height="360" rx="26" fill="url(#grid)"/>
+<circle cx="1050" cy="20" r="260" fill="url(#glow)"/>
+<circle cx="120" cy="370" r="220" fill="url(#glow)" opacity=".65"/>
+<rect x="64" y="52" width="54" height="4" rx="2" fill="url(#line)"/>
+<text x="64" y="92" class="eyebrow">FULL-STACK DEVELOPER</text>
+<text x="62" y="154" class="title">Robiul Islam Ashiq</text>
+<text x="64" y="196" class="role">MERN Stack Developer</text>
+<text x="64" y="228" class="sub">Softvence Alpha · Dhaka, Bangladesh</text>
+<g transform="translate(64 266)">
+<text x="0" y="0" class="metric">2+</text><text x="0" y="24" class="label">YEARS EXPERIENCE</text>
+<line x1="178" y1="-22" x2="178" y2="28" stroke="#ffffff" stroke-opacity=".14"/>
+<text x="206" y="0" class="metric">MERN</text><text x="206" y="24" class="label">CORE STACK</text>
+<line x1="348" y1="-22" x2="348" y2="28" stroke="#ffffff" stroke-opacity=".14"/>
+<text x="376" y="0" class="metric">AI</text><text x="376" y="24" class="label">PRODUCT FOCUS</text>
+</g>
+<g transform="translate(806 58)">
+<rect width="330" height="244" rx="18" fill="#020617" fill-opacity=".78" stroke="#7dd3fc" stroke-opacity=".32"/>
+<path d="M0 48H330" stroke="#fff" stroke-opacity=".09"/>
+<circle cx="27" cy="24" r="6" fill="#fb7185"/><circle cx="50" cy="24" r="6" fill="#fbbf24"/><circle cx="73" cy="24" r="6" fill="#34d399"/>
+<text x="98" y="29" class="code" fill="#94a3b8">profile.ts</text>
+<text x="28" y="90" class="code"><tspan fill="#c084fc">const</tspan><tspan fill="#e2e8f0"> engineer = {</tspan></text>
+<text x="52" y="120" class="code"><tspan fill="#7dd3fc">frontend</tspan><tspan fill="#e2e8f0">: </tspan><tspan fill="#86efac">"React / Next.js"</tspan><tspan fill="#e2e8f0">,</tspan></text>
+<text x="52" y="150" class="code"><tspan fill="#7dd3fc">backend</tspan><tspan fill="#e2e8f0">: </tspan><tspan fill="#86efac">"Node.js / APIs"</tspan><tspan fill="#e2e8f0">,</tspan></text>
+<text x="52" y="180" class="code"><tspan fill="#7dd3fc">principles</tspan><tspan fill="#e2e8f0">: [</tspan><tspan fill="#86efac">"clean"</tspan><tspan fill="#e2e8f0">, </tspan><tspan fill="#86efac">"scalable"</tspan><tspan fill="#e2e8f0">]</tspan></text>
+<text x="28" y="212" class="code" fill="#e2e8f0">};</text>
+</g>
+</svg>
