@@ -1,9 +1,9 @@
 
 <div align="center">
-  <img height="220" src="https://github.com/Robiul1711/Robiul1711/blob/main/Black%20Minimalist%20Corporate%20Business%20Personal%20Profile%20LinkedIn%20Banner.gif" />
+  <img height="220" src="./Black%20Minimalist%20Corporate%20Business%20Personal%20Profile%20LinkedIn%20Banner.gif" />
 </div>
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&pause=1000&color=029BC0&center=true&vCenter=true&width=800&lines=🌟+Front-End+Developer;⚛️+React+Developer;🔥+MERN+Stack+Enthusiast;💻+JavaScript+Lover;📦+MongoDB+Specialist;🚀+Express+JS+Expert" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=029BC0&center=true&vCenter=true&width=800&lines=🌟+Front-End+Developer;⚛️+React+Developer;🔥+MERN+Stack+Enthusiast;💻+JavaScript+Lover;📦+MongoDB+Specialist;🚀+Express+JS+Expert" alt="Typing SVG" />
 </div>
 
 
@@ -63,7 +63,7 @@ Continuously exploring new technologies like TypeScript, GraphQL, and web animat
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Robiul1711&theme=radical" alt="Robiul's GitHub Summary" width="100%" />
 
 <!-- ✅ 2-Column Grid for Stats -->
-<div style="display: flex; justify-content: center; flex-wrap: wrap; gap: 10px; margin-top: 40px;"> <img src="https://denvercoder1-github-readme-stats.vercel.app/api?username=Robiul1711&show_icons=true&count_private=true&theme=react&border_color=7F3FBF&bg_color=0D1117&title_color=F85D7F&icon_color=F8D866" height="192px" /> <img src="https://denvercoder1-github-readme-stats.vercel.app/api/top-langs/?username=Robiul1711&langs_count=8&layout=compact&theme=react&border_color=7F3FBF&bg_color=0D1117&title_color=F85D7F&icon_color=F8D866" height="192px" /> </div>
+<div style="display: flex; justify-content: center; flex-wrap: wrap; gap: 10px; margin-top: 40px;"> <img src="https://github-readme-stats.vercel.app/api?username=Robiul1711&show_icons=true&count_private=true&theme=react&border_color=7F3FBF&bg_color=0D1117&title_color=F85D7F&icon_color=F8D866" height="192px" /> <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Robiul1711&langs_count=8&layout=compact&theme=react&border_color=7F3FBF&bg_color=0D1117&title_color=F85D7F&icon_color=F8D866" height="192px" /> </div>
 
 
 <!-- ✅ Activity Graph Full Width -->
