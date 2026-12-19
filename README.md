@@ -11,13 +11,13 @@
 
 ## 🧑‍💻 About Me
 
-MERN Stack Developer with over 1 year of hands-on experience in designing and developing responsive, full-stack web applications. Passionate about crafting scalable architectures, writing clean, maintainable code, and delivering exceptional user experiences.
+Full-Stack Developer with 2 years of hands-on experience designing and developing responsive web applications, admin dashboards, and mobile apps. I focus on scalable architecture, clean and maintainable code, and smooth user experiences across web and mobile.
 
-Proficient in React, Next.js, Node.js, Express, and MongoDB, with a strong grasp of RESTful API design, state management (Redux, React Query), and authentication systems.
+Proficient in React, Next.js, TypeScript, Node.js, Express, NestJS, MongoDB, PostgreSQL, MySQL, and Prisma, with strong experience in RESTful API design, state management (Redux, React Query), and secure authentication systems.
 
-Experienced in building modern front-end interfaces using Tailwind CSS, Ant Design, and Framer Motion for seamless UX. On the backend, skilled at structuring secure APIs, integrating third-party services, and optimizing database performance.
+Experienced in building modern interfaces with Tailwind CSS, Ant Design, and Framer Motion, as well as cross-platform mobile applications using React Native and Flutter with Dart. On the backend, I build secure APIs, integrate third-party services, and optimize database performance.
 
-Continuously exploring new technologies like TypeScript, GraphQL, and web animations to enhance development efficiency and product quality.
+Currently exploring AI integration, GraphQL, and advanced web animations to improve development efficiency and product quality.
 
 
 
@@ -55,11 +55,6 @@ Continuously exploring new technologies like TypeScript, GraphQL, and web animat
   <br />
   <br />
   <img src="https://skillicons.dev/icons?i=nestjs,flutter,dart,postgres,prisma,mysql,docker,git,github,vercel,netlify,postman,figma,vscode&perline=14" height="45" alt="NestJS, Flutter, Dart, PostgreSQL, Prisma, MySQL, Docker, Git, GitHub, Vercel, Netlify, Postman, Figma and VS Code" />
-  <br />
-  <br />
-  <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" height="32" alt="React Native" />
-  <img src="https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white" height="32" alt="NestJS" />
-  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" height="32" alt="Flutter" />
 </div>
 
 
